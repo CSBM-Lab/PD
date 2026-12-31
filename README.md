@@ -1,1 +1,5 @@
-manual
+## run script:
+
+Rscript filename
+
+## output
